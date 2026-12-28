@@ -1,3 +1,4 @@
+// @ts-nocheck
 "use strict";
 const KEY="omixDigitalProjects_v2";
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
